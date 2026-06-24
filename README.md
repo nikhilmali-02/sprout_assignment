@@ -1,16 +1,36 @@
-# sprout_assignment
+# Sprout Assignment – Nikhil Mali
 
-A new Flutter project.
+Flutter app built for the Sprout Mobile App Developer internship assignment.
 
-## Getting Started
+## Tasks Included
 
-This project is a starting point for a Flutter application.
+### Task 2 – Pop the Color Bubbles
+An interactive single screen for ages 3–5.
+- Floating animated bubbles
+- Tap the correct color bubble
+- Pop animation with scale and opacity
+- Stars and reward feedback after every 5 correct taps
+- Built with Flutter + Cubit
 
-A few resources to get you started if this is your first Flutter project:
+### Task 4 – Camera Object Challenge
+A camera-based learning activity for ages 3–5.
+- Live camera preview
+- Capture and identify objects using Google ML Kit
+- Matches against a target label (e.g. "flower")
+- Reward feedback on correct identification
+- Built with Flutter + Cubit + google_mlkit_image_labeling
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Tech Stack
+- Flutter
+- flutter_bloc (Cubit)
+- camera
+- google_mlkit_image_labeling
+- path / path_provider
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## How to Run
+```bash
+flutter pub get
+flutter run
+```
+
+Open the app and choose Task 2 or Task 4 from the home screen.
