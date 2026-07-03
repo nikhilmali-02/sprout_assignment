@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'features/home/presentation/home_screen.dart';
 
-class SproutAssignmentApp extends StatelessWidget {
-  const SproutAssignmentApp({super.key});
+class PlayLabApp extends StatelessWidget {
+  const PlayLabApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Sprout Assignment',
+      title: 'Play Lab',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,

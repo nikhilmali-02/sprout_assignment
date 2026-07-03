@@ -16,7 +16,7 @@ class HomeScreen extends StatelessWidget {
             children: [
               const SizedBox(height: 20),
               const Text(
-                'Sprout Play Lab',
+                'Play Lab',
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: 32,
@@ -36,7 +36,7 @@ class HomeScreen extends StatelessWidget {
               ),
               const SizedBox(height: 32),
               _TaskCard(
-                title: 'Task 2',
+                title: 'Bubble Pop Game',
                 subtitle: 'Pop the Color Bubbles',
                 icon: Icons.bubble_chart_rounded,
                 color: const Color(0xFFFFB84D),
@@ -49,7 +49,7 @@ class HomeScreen extends StatelessWidget {
               ),
               const SizedBox(height: 20),
               _TaskCard(
-                title: 'Task 4',
+                title: 'Camera Challenge',
                 subtitle: 'Find 3 Flowers',
                 icon: Icons.camera_alt_rounded,
                 color: const Color(0xFF7ED957),

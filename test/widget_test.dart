@@ -12,9 +12,9 @@ import 'package:sprout_assignment/app.dart';
 void main() {
   testWidgets('App shows bubble game screen', (WidgetTester tester) async {
     // Build our app and trigger a frame.
-    await tester.pumpWidget(const SproutAssignmentApp());
+    await tester.pumpWidget(const PlayLabApp());
 
-    expect(find.text('Bubble Game'), findsOneWidget);
-    expect(find.text('Pop Bubble'), findsOneWidget);
+    expect(find.text('Bubble Pop Game'), findsOneWidget);
+    expect(find.text('Pop the Color Bubbles'), findsOneWidget);
   });
 }

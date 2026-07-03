@@ -14,7 +14,7 @@ class BubbleGameCubit extends Cubit<BubbleGameState> {
 
   Future<void> _playPopSound() async {
     await _audioPlayer.stop();
-    await _audioPlayer.play(AssetSource('../assests/audio/pop.mp3'));
+    await _audioPlayer.play(AssetSource('audio/pop.mp3'));
   }
 
   final List<Color> _colorOptions = [
