@@ -1,36 +1,28 @@
-# Sprout Assignment – Nikhil Mali
+Pop the Color Bubbles
 
-Flutter app built for the Sprout Mobile App Developer internship assignment.
+The child hears/sees a target color and taps the matching bubble among several floating on screen. Every 5 correct taps earns a small reward. Wrong taps give gentle feedback and don't interrupt the flow.
 
-## Tasks Included
+Find 3 Flowers
 
-### Task 2 – Pop the Color Bubbles
-An interactive single screen for ages 3–5.
-- Floating animated bubbles
-- Tap the correct color bubble
-- Pop animation with scale and opacity
-- Stars and reward feedback after every 5 correct taps
-- Built with Flutter + Cubit
+A camera-based challenge where the child photographs real objects. Each photo is analyzed with Google ML Kit's image labeling — if the detected label matches an accepted set (flower, plant, petal, flora) above a confidence threshold, it counts toward a target of 3.
 
-### Task 4 – Camera Object Challenge
-A camera-based learning activity for ages 3–5.
-- Live camera preview
-- Capture and identify objects using Google ML Kit
-- Matches against a target label (e.g. "flower")
-- Reward feedback on correct identification
-- Built with Flutter + Cubit + google_mlkit_image_labeling
+Tech Stack
 
-## Tech Stack
-- Flutter
-- flutter_bloc (Cubit)
-- camera
-- google_mlkit_image_labeling
-- path / path_provider
 
-## How to Run
-```bash
-flutter pub get
-flutter run
-```
+Flutter
+Cubit (flutter_bloc) for state management
+camera package for live camera preview and capture
+google_mlkit_image_labeling for on-device object recognition
+audioplayers for sound feedback
 
-Open the app and choose Task 2 or Task 4 from the home screen.
+
+Architecture Notes
+
+Each activity is a self-contained feature module (features/bubble, features/camera) with its own Cubit, state, and screen — no shared state between activities. State transitions follow a strict emit-only pattern: UI never mutates state directly, only dispatches actions to the Cubit.
+
+Known Limitations
+
+
+Camera controller is currently exposed as a public property on CameraChallengeCubit rather than fully encapsulated — a cleaner approach would inject the controller or expose it through state.
+No persistence — scores and progress reset on app restart.
+Built and tested on Android; iOS camera permissions not yet verified.
